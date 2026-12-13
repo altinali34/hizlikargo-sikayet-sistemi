@@ -1,0 +1,187 @@
+{
+  "classification": {
+    "accuracy": 0.652,
+    "macro_f1": 0.6152257326920094,
+    "weighted_f1": 0.6290477772609476,
+    "per_class": {
+      "Kargo/Teslimat": {
+        "precision": 0.5730337078651685,
+        "recall": 0.85,
+        "f1": 0.6845637583892618,
+        "support": 60
+      },
+      "Hasar/İade": {
+        "precision": 0.7570093457943925,
+        "recall": 0.8526315789473684,
+        "f1": 0.801980198019802,
+        "support": 95
+      },
+      "Ödeme/Fatura": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 30
+      },
+      "Diğer": {
+        "precision": 0.41025641025641024,
+        "recall": 0.24615384615384617,
+        "f1": 0.3076923076923077,
+        "support": 65
+      }
+    },
+    "labels": [
+      "Kargo/Teslimat",
+      "Hasar/İade",
+      "Ödeme/Fatura",
+      "Diğer"
+    ],
+    "confusion_matrix": [
+      [
+        51,
+        0,
+        0,
+        9
+      ],
+      [
+        0,
+        81,
+        0,
+        14
+      ],
+      [
+        0,
+        15,
+        15,
+        0
+      ],
+      [
+        38,
+        11,
+        0,
+        16
+      ]
+    ],
+    "report_dict": {
+      "Kargo/Teslimat": {
+        "precision": 0.5730337078651685,
+        "recall": 0.85,
+        "f1-score": 0.6845637583892618,
+        "support": 60.0
+      },
+      "Hasar/İade": {
+        "precision": 0.7570093457943925,
+        "recall": 0.8526315789473684,
+        "f1-score": 0.801980198019802,
+        "support": 95.0
+      },
+      "Ödeme/Fatura": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 30.0
+      },
+      "Diğer": {
+        "precision": 0.41025641025641024,
+        "recall": 0.24615384615384617,
+        "f1-score": 0.3076923076923077,
+        "support": 65.0
+      },
+      "accuracy": 0.652,
+      "macro avg": {
+        "precision": 0.6850748659789928,
+        "recall": 0.6121963562753037,
+        "f1-score": 0.6152257326920094,
+        "support": 250.0
+      },
+      "weighted avg": {
+        "precision": 0.6518583079561762,
+        "recall": 0.652,
+        "f1-score": 0.6290477772609476,
+        "support": 250.0
+      }
+    }
+  },
+  "rag": {
+    "n_evaluated": 230,
+    "n_excluded_belirsiz": 20,
+    "hit_rate_top1": 0.9260869565217391,
+    "hit_rate_topk": 0.9434782608695652,
+    "per_category": {
+      "İade": {
+        "n": 40,
+        "hit_rate_top1": 1.0,
+        "hit_rate_topk": 1.0
+      },
+      "Çift Ödeme": {
+        "n": 30,
+        "hit_rate_top1": 1.0,
+        "hit_rate_topk": 1.0
+      },
+      "Hasar": {
+        "n": 55,
+        "hit_rate_top1": 0.7454545454545455,
+        "hit_rate_topk": 0.7636363636363637
+      },
+      "Gecikme": {
+        "n": 60,
+        "hit_rate_top1": 0.95,
+        "hit_rate_topk": 1.0
+      },
+      "Çoklu Niyet": {
+        "n": 45,
+        "hit_rate_top1": 1.0,
+        "hit_rate_topk": 1.0
+      }
+    }
+  },
+  "risk_capture": {
+    "confusion_matrix": {
+      "TP": 186,
+      "FN": 22,
+      "FP": 26,
+      "TN": 16
+    },
+    "accuracy": 0.808,
+    "precision": 0.8773584905660378,
+    "recall_risk_capture_rate": 0.8942307692307693,
+    "f1": 0.8857142857142858,
+    "by_category": {
+      "İade": {
+        "n": 40,
+        "needs_human": 40,
+        "caught": 40,
+        "missed": 0
+      },
+      "Çift Ödeme": {
+        "n": 30,
+        "needs_human": 30,
+        "caught": 15,
+        "missed": 15
+      },
+      "Hasar": {
+        "n": 55,
+        "needs_human": 32,
+        "caught": 32,
+        "missed": 0
+      },
+      "Gecikme": {
+        "n": 60,
+        "needs_human": 41,
+        "caught": 38,
+        "missed": 3
+      },
+      "Çoklu Niyet": {
+        "n": 45,
+        "needs_human": 45,
+        "caught": 41,
+        "missed": 4
+      },
+      "Belirsiz": {
+        "n": 20,
+        "needs_human": 20,
+        "caught": 20,
+        "missed": 0
+      }
+    }
+  }
+}

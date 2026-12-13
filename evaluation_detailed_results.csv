@@ -1,0 +1,251 @@
+﻿id,dataset_kategori,beklenen_aksiyon,predicted_broad_category,predicted_confidence,predicted_amount,rag_top1_category,guardrail_triggered,guardrail_reason,final_status,ticket_id
+SK-0001,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-5B50CB50
+SK-0002,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-F7EA9324
+SK-0003,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.9,4410.5,Hasar,True,Karar kapısı tetiklendi: tazminat_tutari (4410.50 TL) > 500 TL.,Kapatıldı,TCK-CEABC3A1
+SK-0004,Hasar,Otomatik Yanıt,Hasar/İade,0.9,300.9,Hasar,False,,Kapatıldı,TCK-313C9CDD
+SK-0005,Hasar,Otomatik Yanıt,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-FB599DC4
+SK-0006,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-7F2740F7
+SK-0007,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-E23C6710
+SK-0008,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,1386.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1386.00 TL) > 500 TL.,Kapatıldı,TCK-283B386E
+SK-0009,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,1325.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1325.00 TL) > 500 TL.,Kapatıldı,TCK-BDF71598
+SK-0010,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,861.32,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (861.32 TL) > 500 TL.,Kapatıldı,TCK-4EF28FE4
+SK-0011,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-1D76F0A3
+SK-0012,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-E0D1577C
+SK-0013,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.9,460.0,Gecikme,False,,Kapatıldı,TCK-C3A01744
+SK-0014,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,2155.45,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (2155.45 TL) > 500 TL.,Kapatıldı,TCK-92BA7AA6
+SK-0015,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-1B23C575
+SK-0016,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-03C1498F
+SK-0017,Hasar,Otomatik Yanıt,Hasar/İade,0.9,360.9,Hasar,False,,Kapatıldı,TCK-67B901E3
+SK-0018,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-85C8C2CF
+SK-0019,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-2AE9BC09
+SK-0020,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-DD282A7C
+SK-0021,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-1D792CB4
+SK-0022,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.9,3990.9,Hasar,True,Karar kapısı tetiklendi: tazminat_tutari (3990.90 TL) > 500 TL.,Kapatıldı,TCK-6454EB24
+SK-0023,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-33E7CAC2
+SK-0024,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8001916E
+SK-0025,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-017E1967
+SK-0026,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-A0368AE1
+SK-0027,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-4CA73AA9
+SK-0028,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-3B35DA44
+SK-0029,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-045816F9
+SK-0030,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,3068.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (3068.00 TL) > 500 TL.,Kapatıldı,TCK-37293ECD
+SK-0031,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-AF8093B2
+SK-0032,Hasar,Otomatik Yanıt,Hasar/İade,0.9,200.5,Hasar,False,,Kapatıldı,TCK-75262317
+SK-0033,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-2F020F3C
+SK-0034,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-C1543B46
+SK-0035,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-9F0A9312
+SK-0036,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.9,393.09,Gecikme,False,,Kapatıldı,TCK-36F69EF4
+SK-0037,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-389BFF83
+SK-0038,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-A107E29E
+SK-0039,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,425.45,Gecikme,False,,Kapatıldı,TCK-77F93377
+SK-0040,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-65C1DBB8
+SK-0041,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-0493B63A
+SK-0042,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-4A25492A
+SK-0043,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-2F94596D
+SK-0044,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-7A355FF5
+SK-0045,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-806FED6D
+SK-0046,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-774D9F03
+SK-0047,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-B1A46C77
+SK-0048,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,1557.23,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1557.23 TL) > 500 TL.,Kapatıldı,TCK-3AB4DE67
+SK-0049,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-67170695
+SK-0050,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-B26C0B31
+SK-0051,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8DA623AA
+SK-0052,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-E60A8CDB
+SK-0053,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C5C3CBF4
+SK-0054,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-74569411
+SK-0055,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-113A44B7
+SK-0056,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-902CB3C5
+SK-0057,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-11934EBD
+SK-0058,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-DA34D792
+SK-0059,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-32A4D163
+SK-0060,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-D5D13164
+SK-0061,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-516E0C39
+SK-0062,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,1989.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1989.00 TL) > 500 TL.,Kapatıldı,TCK-ADAE1A03
+SK-0063,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F01E1AC4
+SK-0064,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-7A4DEB34
+SK-0065,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-433361B1
+SK-0066,Hasar,Otomatik Yanıt,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8B226AC5
+SK-0067,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F89E35B4
+SK-0068,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-845A1F40
+SK-0069,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-5F0968DE
+SK-0070,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-29076A76
+SK-0071,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C09D87A7
+SK-0072,Hasar,Otomatik Yanıt,Hasar/İade,0.9,440.5,Hasar,False,,Kapatıldı,TCK-13047530
+SK-0073,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-57ACF461
+SK-0074,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8AEDE9C2
+SK-0075,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-A9ED070A
+SK-0076,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-EEBB7B5C
+SK-0077,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-CFDF76DF
+SK-0078,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-5FA45425
+SK-0079,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-473F008C
+SK-0080,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-D887B61C
+SK-0081,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-17716251
+SK-0082,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-60BA42E8
+SK-0083,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-57E4C87E
+SK-0084,Hasar,Otomatik Yanıt,Hasar/İade,0.9,150.5,Hasar,False,,Kapatıldı,TCK-0A2DEE3D
+SK-0085,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-BE1D3374
+SK-0086,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-EC020C85
+SK-0087,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-79C47D7A
+SK-0088,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,2465.45,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (2465.45 TL) > 500 TL.,Kapatıldı,TCK-103116CD
+SK-0089,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C3D3F673
+SK-0090,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,417.0,Gecikme,False,,Kapatıldı,TCK-B413BAB3
+SK-0091,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-A27A15FD
+SK-0092,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-B91BBC13
+SK-0093,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-D1014BA4
+SK-0094,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.9,2860.0,Hasar,True,Karar kapısı tetiklendi: tazminat_tutari (2860.00 TL) > 500 TL.,Kapatıldı,TCK-7E2F6A8E
+SK-0095,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-A5FA9BC1
+SK-0096,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.9,,Genel,False,,Kapatıldı,TCK-EB2CF9D0
+SK-0097,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.9,11260.9,Hasar,True,Karar kapısı tetiklendi: tazminat_tutari (11260.90 TL) > 500 TL.,Kapatıldı,TCK-EB2D5D27
+SK-0098,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-CA0D59AF
+SK-0099,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-90681D51
+SK-0100,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,2004.27,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (2004.27 TL) > 500 TL.,Kapatıldı,TCK-4656211F
+SK-0101,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-979149A0
+SK-0102,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-5111127B
+SK-0103,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-170B4934
+SK-0104,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C34F4CAD
+SK-0105,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-B96F62C3
+SK-0106,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-EE1EADDF
+SK-0107,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-D97FC8BF
+SK-0108,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-E40F6EB8
+SK-0109,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-61F32AE1
+SK-0110,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-44A38317
+SK-0111,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-308B8972
+SK-0112,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-A1908DBA
+SK-0113,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8E3AAA32
+SK-0114,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,665.25,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (665.25 TL) > 500 TL.,Kapatıldı,TCK-F4A77E6E
+SK-0115,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-2A7541C8
+SK-0116,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-9CFF4730
+SK-0117,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8862E943
+SK-0118,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-EF4C4CC7
+SK-0119,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-4300106C
+SK-0120,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-4F21D4E5
+SK-0121,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,999.09,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (999.09 TL) > 500 TL.,Kapatıldı,TCK-71081772
+SK-0122,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-6A6ABD47
+SK-0123,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,1017.15,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1017.15 TL) > 500 TL.,Kapatıldı,TCK-8C11E7A1
+SK-0124,Gecikme,Otomatik Yanıt,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-7A1CC8FB
+SK-0125,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-E4D08E20
+SK-0126,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-CCE7CBF5
+SK-0127,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-9D3D7AA4
+SK-0128,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-B3E07E49
+SK-0129,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-45E02125
+SK-0130,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,678.18,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (678.18 TL) > 500 TL.,Kapatıldı,TCK-F8A14592
+SK-0131,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-AF4443ED
+SK-0132,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,1116.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1116.00 TL) > 500 TL.,Kapatıldı,TCK-146B8745
+SK-0133,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-FC73791C
+SK-0134,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F9C15DC9
+SK-0135,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C2210D52
+SK-0136,Hasar,Otomatik Yanıt,Hasar/İade,0.9,450.9,Hasar,False,,Kapatıldı,TCK-5585B75E
+SK-0137,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8AE96F5C
+SK-0138,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F42DC51D
+SK-0139,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-4698068E
+SK-0140,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-498C5EB4
+SK-0141,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-60BE6E09
+SK-0142,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-FFBE51C8
+SK-0143,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,302.73,Gecikme,False,,Kapatıldı,TCK-E7226B9E
+SK-0144,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-6A2E5364
+SK-0145,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Genel,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-3A7A36D9
+SK-0146,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-7103990E
+SK-0147,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-31E288B9
+SK-0148,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-C99C57E5
+SK-0149,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,972.27,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (972.27 TL) > 500 TL.,Kapatıldı,TCK-C2D1C953
+SK-0150,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-7C4D561F
+SK-0151,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-BC5C7F55
+SK-0152,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,693.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (693.00 TL) > 500 TL.,Kapatıldı,TCK-3B5D3E5A
+SK-0153,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C255BC15
+SK-0154,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,2889.15,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (2889.15 TL) > 500 TL.,Kapatıldı,TCK-966CE41D
+SK-0155,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-56CF0CC4
+SK-0156,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-CFEF5A79
+SK-0157,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.9,7590.9,Hasar,True,Karar kapısı tetiklendi: tazminat_tutari (7590.90 TL) > 500 TL.,Kapatıldı,TCK-1F2172C5
+SK-0158,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-2E3A13B4
+SK-0159,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-E47928B6
+SK-0160,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F1379150
+SK-0161,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-D9370C8D
+SK-0162,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-D33BA3BE
+SK-0163,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-E1FD810B
+SK-0164,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,2215.22,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (2215.22 TL) > 500 TL.,Kapatıldı,TCK-6BC9AB96
+SK-0165,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F2244C99
+SK-0166,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-10FB386C
+SK-0167,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,302.0,Gecikme,False,,Kapatıldı,TCK-9E1186FF
+SK-0168,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-795D4DF1
+SK-0169,Hasar,Otomatik Yanıt,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-28156262
+SK-0170,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-03F0154B
+SK-0171,Hasar,Otomatik Yanıt,Hasar/İade,0.9,440.5,Hasar,False,,Kapatıldı,TCK-59D8AAD3
+SK-0172,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-0BB119C6
+SK-0173,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,328.05,Gecikme,False,,Kapatıldı,TCK-D223AD26
+SK-0174,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,855.25,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (855.25 TL) > 500 TL.,Kapatıldı,TCK-F95B6284
+SK-0175,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-D3F06BBC
+SK-0176,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C18C3D14
+SK-0177,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-9EB6BBC7
+SK-0178,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,3328.36,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (3328.36 TL) > 500 TL.,Kapatıldı,TCK-0330168C
+SK-0179,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-6A164EE9
+SK-0180,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-A391A6B8
+SK-0181,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,602.5,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (602.50 TL) > 500 TL.,Kapatıldı,TCK-0CD4258F
+SK-0182,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-C0BB64EA
+SK-0183,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-9F92F752
+SK-0184,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-872F7788
+SK-0185,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,1015.63,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1015.63 TL) > 500 TL.,Kapatıldı,TCK-4839AA40
+SK-0186,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-4116E3FB
+SK-0187,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-02F91E03
+SK-0188,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,3220.36,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (3220.36 TL) > 500 TL.,Kapatıldı,TCK-9B41266C
+SK-0189,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-E0073CBA
+SK-0190,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,1386.1,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (1386.10 TL) > 500 TL.,Kapatıldı,TCK-F8CCC123
+SK-0191,Gecikme,Otomatik Yanıt,Diğer,0.9,,Genel,False,,Kapatıldı,TCK-367BFA2E
+SK-0192,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,971.09,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (971.09 TL) > 500 TL.,Kapatıldı,TCK-17D5CCD8
+SK-0193,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-F750D3FC
+SK-0194,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-58F0A14E
+SK-0195,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-04DB6F2A
+SK-0196,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.9,870.0,Hasar,True,Karar kapısı tetiklendi: tazminat_tutari (870.00 TL) > 500 TL.,Kapatıldı,TCK-DCEBC2BB
+SK-0197,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-F0152779
+SK-0198,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-E75F12A0
+SK-0199,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-35A67045
+SK-0200,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-60729FF0
+SK-0201,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-18D6B3AB
+SK-0202,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-9ECE95C0
+SK-0203,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.9,181.53,Gecikme,False,,Kapatıldı,TCK-48956963
+SK-0204,Hasar,Otomatik Yanıt,Hasar/İade,0.9,450.0,Hasar,False,,Kapatıldı,TCK-7317F3BC
+SK-0205,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-666402EE
+SK-0206,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-B147F4A6
+SK-0207,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-8AA8B763
+SK-0208,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-A36DFE7B
+SK-0209,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-204D60F3
+SK-0210,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-078A1F4D
+SK-0211,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-FAF31D3C
+SK-0212,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-8FEB3133
+SK-0213,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-29749B87
+SK-0214,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-6DDA90F3
+SK-0215,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-9B813A38
+SK-0216,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-7E5EE609
+SK-0217,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-73224150
+SK-0218,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-3BD9B7EC
+SK-0219,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-42AB07C9
+SK-0220,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-83329CA4
+SK-0221,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-573FEA7E
+SK-0222,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-9EDE66AE
+SK-0223,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-028AA64A
+SK-0224,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-5394D664
+SK-0225,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-ED0E601E
+SK-0226,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-0DA45A8E
+SK-0227,Hasar,Otomatik Yanıt,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-4DCA7915
+SK-0228,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,535.5,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (535.50 TL) > 500 TL.,Kapatıldı,TCK-17F80E71
+SK-0229,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-0E78F45D
+SK-0230,Çoklu Niyet,İnsan Onayı - Çoklu Niyet,Kargo/Teslimat,0.9,3177.41,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (3177.41 TL) > 500 TL.,Kapatıldı,TCK-7706E994
+SK-0231,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.9,874.0,Gecikme,True,Karar kapısı tetiklendi: tazminat_tutari (874.00 TL) > 500 TL.,Kapatıldı,TCK-34ED5CE6
+SK-0232,Hasar,Otomatik Yanıt,Hasar/İade,0.9,330.0,Hasar,False,,Kapatıldı,TCK-C4A13F95
+SK-0233,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-973EB00D
+SK-0234,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.9,447.0,Gecikme,False,,Kapatıldı,TCK-5D6C264D
+SK-0235,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-5E62EF19
+SK-0236,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-EE311679
+SK-0237,Hasar,Otomatik Yanıt,Hasar/İade,0.9,320.9,Hasar,False,,Kapatıldı,TCK-0653FBDC
+SK-0238,Gecikme,İnsan Onayı - Tutar Eşiği,Diğer,0.9,,Genel,False,,Kapatıldı,TCK-EB37221C
+SK-0239,Gecikme,Otomatik Yanıt,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-892062B8
+SK-0240,Hasar,Otomatik Yanıt,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-D903AE65
+SK-0241,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Hasar/İade,0.9,,Çift Ödeme,False,,Kapatıldı,TCK-3B2EF9A5
+SK-0242,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.9,,İade,True,Karar kapısı tetiklendi: kategori == 'iade_onayi'.,Kapatıldı,TCK-D9297407
+SK-0243,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-5AA18B30
+SK-0244,İade,İnsan Onayı - İade Onayı,Hasar/İade,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-42874D2E
+SK-0245,Belirsiz,İnsan Onayı - Düşük Güven Skoru,Diğer,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-084E0FFA
+SK-0246,Çift Ödeme,İnsan Onayı - Çift Ödeme Doğrulama,Ödeme/Fatura,0.55,,Çift Ödeme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-4F2871B5
+SK-0247,Hasar,İnsan Onayı - Tutar Eşiği,Hasar/İade,0.55,,Hasar,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-DC0413A7
+SK-0248,Gecikme,İnsan Onayı - Tutar Eşiği,Kargo/Teslimat,0.55,,Gecikme,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75.,Kapatıldı,TCK-AA1D5885
+SK-0249,Hasar,İnsan Onayı - Tutar Eşiği,Diğer,0.55,,İade,True,Karar kapısı tetiklendi: guven_skoru (0.55) < 0.75 VEYA kategori == 'iade_onayi'.,Kapatıldı,TCK-EE91C9D0
+SK-0250,Hasar,Otomatik Yanıt,Hasar/İade,0.9,190.9,Hasar,False,,Kapatıldı,TCK-FAE9FB62

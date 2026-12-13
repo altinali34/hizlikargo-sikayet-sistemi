@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "SK-0001",
+    "metin": "Masaüstü Bilgisayar ürününü beğenmedim, 14 gün içindeyim, iade etmek istiyorum. Sipariş no: HK-108167.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-108167",
+    "tutar_tl": 3350.5
+  },
+  {
+    "id": "SK-0002",
+    "metin": "HK-109935 numaralı siparişte tek ürün aldım ama hesabımdan iki ayrı ödeme düştü, mükerrer ödeme iadesi istiyorum.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-109935",
+    "tutar_tl": 7780.5
+  },
+  {
+    "id": "SK-0003",
+    "metin": "Kahve Makinesi siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-109932.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 4410 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-109932",
+    "tutar_tl": 4410.5
+  },
+  {
+    "id": "SK-0004",
+    "metin": "HK-108445 numaralı siparişimde Kitap Seti paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 301 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-108445",
+    "tutar_tl": 300.9
+  },
+  {
+    "id": "SK-0005",
+    "metin": "Üzgünüm ama Kablosuz Kulaklık ürünüm tamamen kullanılmaz halde, anakartı parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 370 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-109432",
+    "tutar_tl": 370.5
+  },
+  {
+    "id": "SK-0006",
+    "metin": "Samsun adresine gönderilen Yatak Örtüsü Seti siparişim hâlâ elime ulaşmadı, 10 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2680 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-102266",
+    "tutar_tl": 5360.5
+  },
+  {
+    "id": "SK-0007",
+    "metin": "Koşu Bandı siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-106798",
+    "tutar_tl": 1890.9
+  },
+  {
+    "id": "SK-0008",
+    "metin": "Hem kargo 7 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Saç Kurutma Makinesi için acil dönüş bekliyorum (HK-101773).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-101773",
+    "tutar_tl": 3960
+  },
+  {
+    "id": "SK-0009",
+    "metin": "Siparişimi 14 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-104506). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1325 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104506",
+    "tutar_tl": 2650
+  },
+  {
+    "id": "SK-0010",
+    "metin": "Ofis Koltuğu siparişim hem 7 gün geç geldi hem de kutu açıldığında bıçak ünitesi kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-100410).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-100410",
+    "tutar_tl": 2460.9
+  },
+  {
+    "id": "SK-0011",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Ofis Koltuğu siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-109554",
+    "tutar_tl": 1610
+  },
+  {
+    "id": "SK-0012",
+    "metin": "Banka ekstreme baktığımda Kahve Makinesi siparişim için iki kez çekim yapılmış görünüyor (HK-101612). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-101612",
+    "tutar_tl": 7930.9
+  },
+  {
+    "id": "SK-0013",
+    "metin": "Merhaba, Oyun Konsolu siparişim 8 gündür gelmedi, sözü verilen teslim tarihi geçeli oldu. Sipariş no: HK-109016. Ne zaman gelecek?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~460 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-109016",
+    "tutar_tl": 1150
+  },
+  {
+    "id": "SK-0014",
+    "metin": "Siparişimi 14 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-109173). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2155 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-109173",
+    "tutar_tl": 4310.9
+  },
+  {
+    "id": "SK-0015",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Saç Kurutma Makinesi siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-102434",
+    "tutar_tl": 4720.9
+  },
+  {
+    "id": "SK-0016",
+    "metin": "Mersin adresine gönderilen Parfüm Seti siparişim hâlâ elime ulaşmadı, 6 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~816 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-108004",
+    "tutar_tl": 2720
+  },
+  {
+    "id": "SK-0017",
+    "metin": "HK-103228 numaralı siparişimde Erkek Ceket paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 361 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-103228",
+    "tutar_tl": 360.9
+  },
+  {
+    "id": "SK-0018",
+    "metin": "HK-107237 numaralı siparişte tek ürün aldım ama hesabımdan iki ayrı ödeme düştü, mükerrer ödeme iadesi istiyorum.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-107237",
+    "tutar_tl": 3680.9
+  },
+  {
+    "id": "SK-0019",
+    "metin": "Blender Seti ürünüm acil lazımdı, 3 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~642 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-103853",
+    "tutar_tl": 4280
+  },
+  {
+    "id": "SK-0020",
+    "metin": "Paketi açtığımda Parfüm Seti ürününün su haznesi bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 341 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-101245",
+    "tutar_tl": 340.9
+  },
+  {
+    "id": "SK-0021",
+    "metin": "Ürün açıklamasıyla gelen Mikrodalga Fırın birbirini tutmuyor, iade talep ediyorum (HK-109616).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109616",
+    "tutar_tl": 3110.9
+  },
+  {
+    "id": "SK-0022",
+    "metin": "Cilt Bakım Seti siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-103501.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 3991 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-103501",
+    "tutar_tl": 3990.9
+  },
+  {
+    "id": "SK-0023",
+    "metin": "Ürün açıklamasıyla gelen Elektrikli Süpürge birbirini tutmuyor, iade talep ediyorum (HK-104135).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-104135",
+    "tutar_tl": 1800
+  },
+  {
+    "id": "SK-0024",
+    "metin": "Bursa adresine gönderilen Saç Kurutma Makinesi siparişim hâlâ elime ulaşmadı, 1 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~224 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-102621",
+    "tutar_tl": 4470.9
+  },
+  {
+    "id": "SK-0025",
+    "metin": "Kargo takip numaram HKT-55429, 14 gündür güncelleme yok. Kadın Çantası siparişim nerede kaldı?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2370 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-103611",
+    "tutar_tl": 4740.9
+  },
+  {
+    "id": "SK-0026",
+    "metin": "Hediye olarak aldığım Blender Seti ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-103824",
+    "tutar_tl": 4880.5
+  },
+  {
+    "id": "SK-0027",
+    "metin": "Parfüm Seti ürünüm acil lazımdı, 2 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~42 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-109863",
+    "tutar_tl": 420.9
+  },
+  {
+    "id": "SK-0028",
+    "metin": "Sanırım yanlış bir şey oldu ama tam olarak ne olduğunu bilmiyorum, kargo mu geç kaldı yoksa ürün mü yanlış anlayamadım.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0029",
+    "metin": "Siparişim çok geç ulaştı (7 gün), üstüne üstlük Kablosuz Kulaklık hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-100828",
+    "tutar_tl": 1480.9
+  },
+  {
+    "id": "SK-0030",
+    "metin": "Hem kargo 8 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Elektrikli Süpürge için acil dönüş bekliyorum (HK-107430).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107430",
+    "tutar_tl": 7670
+  },
+  {
+    "id": "SK-0031",
+    "metin": "Hediye olarak aldığım Saç Kurutma Makinesi ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-108431",
+    "tutar_tl": 4370
+  },
+  {
+    "id": "SK-0032",
+    "metin": "Koşu Bandı siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-106211.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 200 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-106211",
+    "tutar_tl": 200.5
+  },
+  {
+    "id": "SK-0033",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Çocuk Kitap Seti siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-109669",
+    "tutar_tl": 3540
+  },
+  {
+    "id": "SK-0034",
+    "metin": "Üzgünüm ama Masaj Aleti ürünüm tamamen kullanılmaz halde, kumandası parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 770 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-106071",
+    "tutar_tl": 770.5
+  },
+  {
+    "id": "SK-0035",
+    "metin": "Ürün açıklamasıyla gelen Mutfak Robotu birbirini tutmuyor, iade talep ediyorum (HK-100659).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-100659",
+    "tutar_tl": 4050
+  },
+  {
+    "id": "SK-0036",
+    "metin": "Siparişimi 2 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-100590). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~393 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-100590",
+    "tutar_tl": 3930.9
+  },
+  {
+    "id": "SK-0037",
+    "metin": "Daha önce yazdığım mesaja hâlâ cevap gelmedi, konu neydi tam hatırlamıyorum bile.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0038",
+    "metin": "Siparişim çok geç ulaştı (5 gün), üstüne üstlük Mutfak Robotu hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-108313",
+    "tutar_tl": 6920.5
+  },
+  {
+    "id": "SK-0039",
+    "metin": "Siparişimi 10 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-107962). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~425 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-107962",
+    "tutar_tl": 850.9
+  },
+  {
+    "id": "SK-0040",
+    "metin": "Üzgünüm ama Mikrodalga Fırın ürünüm tamamen kullanılmaz halde, tekerleği parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 11450 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107657",
+    "tutar_tl": 11450
+  },
+  {
+    "id": "SK-0041",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Saç Kurutma Makinesi siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-104949",
+    "tutar_tl": 2180.5
+  },
+  {
+    "id": "SK-0042",
+    "metin": "Hediye olarak aldığım Kitap Seti ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109316",
+    "tutar_tl": 3320
+  },
+  {
+    "id": "SK-0043",
+    "metin": "Kahve Makinesi ürünü hem geç geldi hem de gövdesi parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-105120",
+    "tutar_tl": 9960
+  },
+  {
+    "id": "SK-0044",
+    "metin": "Üzgünüm ama Mikrodalga Fırın ürünüm tamamen kullanılmaz halde, kumandası parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 3771 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-108270",
+    "tutar_tl": 3770.9
+  },
+  {
+    "id": "SK-0045",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Termos Seti siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-106951",
+    "tutar_tl": 7210.5
+  },
+  {
+    "id": "SK-0046",
+    "metin": "Aldığım Dizüstü Bilgisayar Standı hasarlı geldi, gövdesi kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 9931 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107102",
+    "tutar_tl": 9930.9
+  },
+  {
+    "id": "SK-0047",
+    "metin": "Trabzon adresine gönderilen Projeksiyon Cihazı siparişim hâlâ elime ulaşmadı, 6 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~864 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104065",
+    "tutar_tl": 2880
+  },
+  {
+    "id": "SK-0048",
+    "metin": "Merhaba, Koşu Bandı siparişim 9 gündür gelmedi, sözü verilen teslim tarihi geçeli oldu. Sipariş no: HK-100009. Ne zaman gelecek?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1557 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-100009",
+    "tutar_tl": 3460.5
+  },
+  {
+    "id": "SK-0049",
+    "metin": "Ürün açıklamasıyla gelen Kahve Makinesi birbirini tutmuyor, iade talep ediyorum (HK-108117).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-108117",
+    "tutar_tl": 1620.9
+  },
+  {
+    "id": "SK-0050",
+    "metin": "Bir şey söylemek istiyorum ama nasıl anlatacağımı bilemiyorum, kafam karıştı resmen.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0051",
+    "metin": "4 Kişilik Yemek Takımı ürünü hem geç geldi hem de kumandası parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-100502",
+    "tutar_tl": 2400.5
+  },
+  {
+    "id": "SK-0052",
+    "metin": "Üzgünüm ama Masaj Aleti ürünüm tamamen kullanılmaz halde, cam kapağı parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 7170 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-106209",
+    "tutar_tl": 7170
+  },
+  {
+    "id": "SK-0053",
+    "metin": "Bu ne böyle, hiç memnun kalmadım, ilgilenin artık.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0054",
+    "metin": "Ofis Koltuğu siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-104781",
+    "tutar_tl": 2750.9
+  },
+  {
+    "id": "SK-0055",
+    "metin": "Hediye olarak aldığım Cilt Bakım Seti ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-106770",
+    "tutar_tl": 420
+  },
+  {
+    "id": "SK-0056",
+    "metin": "Müşteri hizmetleriyle daha önce konuşmuştum ama sonuç alamadım, tekrar yazıyorum.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0057",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 4 gün gecikme oldu, Tablet hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~668 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-103295",
+    "tutar_tl": 3340.5
+  },
+  {
+    "id": "SK-0058",
+    "metin": "Geçen hafta bir şey sipariş etmiştim, hâlâ bir haber yok, ne oldu acaba?",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0059",
+    "metin": "Daha önce yazdığım mesaja hâlâ cevap gelmedi, konu neydi tam hatırlamıyorum bile.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0060",
+    "metin": "Banka ekstreme baktığımda Termos Seti siparişim için iki kez çekim yapılmış görünüyor (HK-104161). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-104161",
+    "tutar_tl": 4850.5
+  },
+  {
+    "id": "SK-0061",
+    "metin": "Paketi açtığımda Oyun Konsolu ürününün su haznesi bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 380 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-106625",
+    "tutar_tl": 380.5
+  },
+  {
+    "id": "SK-0062",
+    "metin": "Termos Seti siparişim hem 6 gün geç geldi hem de kutu açıldığında tekerleği kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-103115).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-103115",
+    "tutar_tl": 6630
+  },
+  {
+    "id": "SK-0063",
+    "metin": "Kadın Çantası ürünü hem geç geldi hem de bıçak ünitesi parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-105327",
+    "tutar_tl": 5630.5
+  },
+  {
+    "id": "SK-0064",
+    "metin": "Masaj Aleti siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109424",
+    "tutar_tl": 3150
+  },
+  {
+    "id": "SK-0065",
+    "metin": "Banka ekstreme baktığımda Mikrodalga Fırın siparişim için iki kez çekim yapılmış görünüyor (HK-106484). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-106484",
+    "tutar_tl": 2960
+  },
+  {
+    "id": "SK-0066",
+    "metin": "Üzgünüm ama Cilt Bakım Seti ürünüm tamamen kullanılmaz halde, bıçak ünitesi parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 390 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-106790",
+    "tutar_tl": 390.5
+  },
+  {
+    "id": "SK-0067",
+    "metin": "Aldığım Koşu Bandı hasarlı geldi, kablosu kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 6010 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107921",
+    "tutar_tl": 6010.5
+  },
+  {
+    "id": "SK-0068",
+    "metin": "Termos Seti ürünüm acil lazımdı, 14 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1810 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-106596",
+    "tutar_tl": 3620
+  },
+  {
+    "id": "SK-0069",
+    "metin": "Yanlış beden/renk geldi, Çocuk Kitap Seti ürününü iade edip bedelimi geri almak istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-107245",
+    "tutar_tl": 4840.5
+  },
+  {
+    "id": "SK-0070",
+    "metin": "Mikrodalga Fırın ürününü beğenmedim, 14 gün içindeyim, iade etmek istiyorum. Sipariş no: HK-109012.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109012",
+    "tutar_tl": 330.5
+  },
+  {
+    "id": "SK-0071",
+    "metin": "Ankara adresine gönderilen Oyun Konsolu siparişim hâlâ elime ulaşmadı, 1 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~213 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-105168",
+    "tutar_tl": 4250.5
+  },
+  {
+    "id": "SK-0072",
+    "metin": "HK-105632 numaralı siparişimde Çocuk Kitap Seti paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 440 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-105632",
+    "tutar_tl": 440.5
+  },
+  {
+    "id": "SK-0073",
+    "metin": "Gaziantep adresine gönderilen Masaj Aleti siparişim hâlâ elime ulaşmadı, 1 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~48 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-104741",
+    "tutar_tl": 960
+  },
+  {
+    "id": "SK-0074",
+    "metin": "Kargo takip numaram HKT-55244, 5 gündür güncelleme yok. Parfüm Seti siparişim nerede kaldı?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1050 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104351",
+    "tutar_tl": 4200
+  },
+  {
+    "id": "SK-0075",
+    "metin": "Mersin adresine gönderilen Akıllı Telefon Kılıfı siparişim hâlâ elime ulaşmadı, 6 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1455 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-100711",
+    "tutar_tl": 4850.9
+  },
+  {
+    "id": "SK-0076",
+    "metin": "Ürün açıklamasıyla gelen Televizyon (55 inç) birbirini tutmuyor, iade talep ediyorum (HK-101229).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-101229",
+    "tutar_tl": 950
+  },
+  {
+    "id": "SK-0077",
+    "metin": "Bu ne böyle, hiç memnun kalmadım, ilgilenin artık.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0078",
+    "metin": "Projeksiyon Cihazı siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-103920",
+    "tutar_tl": 3780
+  },
+  {
+    "id": "SK-0079",
+    "metin": "Hediye olarak aldığım Masaj Aleti ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-103241",
+    "tutar_tl": 2320
+  },
+  {
+    "id": "SK-0080",
+    "metin": "Hediye olarak aldığım Blender Seti ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-100977",
+    "tutar_tl": 990.5
+  },
+  {
+    "id": "SK-0081",
+    "metin": "Malatya adresine gönderilen Mikrodalga Fırın siparişim hâlâ elime ulaşmadı, 14 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~760 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-101697",
+    "tutar_tl": 1520.5
+  },
+  {
+    "id": "SK-0082",
+    "metin": "Bir şey söylemek istiyorum ama nasıl anlatacağımı bilemiyorum, kafam karıştı resmen.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0083",
+    "metin": "Ödemeyi yaparken sayfa yenilendi ve kartımdan 6360 TL iki defa çekildi, Koşu Bandı siparişi tek. Lütfen inceleyin.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-103770",
+    "tutar_tl": 6360.5
+  },
+  {
+    "id": "SK-0084",
+    "metin": "HK-102851 numaralı siparişimde Oyuncak Araba Seti paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 150 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-102851",
+    "tutar_tl": 150.5
+  },
+  {
+    "id": "SK-0085",
+    "metin": "Üzgünüm ama Parfüm Seti ürünüm tamamen kullanılmaz halde, bıçak ünitesi parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 7110 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107043",
+    "tutar_tl": 7110.5
+  },
+  {
+    "id": "SK-0086",
+    "metin": "Bir şey söylemek istiyorum ama nasıl anlatacağımı bilemiyorum, kafam karıştı resmen.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0087",
+    "metin": "Banka ekstreme baktığımda Cilt Bakım Seti siparişim için iki kez çekim yapılmış görünüyor (HK-102725). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-102725",
+    "tutar_tl": 7250.5
+  },
+  {
+    "id": "SK-0088",
+    "metin": "Merhaba, Kahve Makinesi siparişim 14 gündür gelmedi, sözü verilen teslim tarihi geçeli oldu. Sipariş no: HK-106735. Ne zaman gelecek?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2465 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-106735",
+    "tutar_tl": 4930.9
+  },
+  {
+    "id": "SK-0089",
+    "metin": "Bu Dizüstü Bilgisayar Standı ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55303.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 6710 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-103180",
+    "tutar_tl": 6710
+  },
+  {
+    "id": "SK-0090",
+    "metin": "Termos Seti siparişim hem 6 gün geç geldi hem de kutu açıldığında kablosu kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-107606).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107606",
+    "tutar_tl": 1390
+  },
+  {
+    "id": "SK-0091",
+    "metin": "Ürün açıklamasıyla gelen Oyun Konsolu birbirini tutmuyor, iade talep ediyorum (HK-104720).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-104720",
+    "tutar_tl": 3760.5
+  },
+  {
+    "id": "SK-0092",
+    "metin": "Paketi açtığımda Mikrodalga Fırın ürününün anakartı bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 441 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-101419",
+    "tutar_tl": 440.9
+  },
+  {
+    "id": "SK-0093",
+    "metin": "Siparişim çok geç ulaştı (2 gün), üstüne üstlük Koşu Bandı hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102417",
+    "tutar_tl": 8990
+  },
+  {
+    "id": "SK-0094",
+    "metin": "HK-106043 numaralı siparişimde Bebek Arabası paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 2860 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-106043",
+    "tutar_tl": 2860
+  },
+  {
+    "id": "SK-0095",
+    "metin": "Banka ekstreme baktığımda Oyun Konsolu siparişim için iki kez çekim yapılmış görünüyor (HK-104708). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-104708",
+    "tutar_tl": 2470.9
+  },
+  {
+    "id": "SK-0096",
+    "metin": "HK-108179 numaralı siparişim planlanan tarihten 4 gün sonra hâlâ teslim edilmedi, bilgi almak istiyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~840 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-108179",
+    "tutar_tl": 4200.9
+  },
+  {
+    "id": "SK-0097",
+    "metin": "HK-107933 numaralı siparişimde Erkek Ceket paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 11261 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107933",
+    "tutar_tl": 11260.9
+  },
+  {
+    "id": "SK-0098",
+    "metin": "Siparişim çok geç ulaştı (6 gün), üstüne üstlük Akıllı Telefon Kılıfı hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-106686",
+    "tutar_tl": 7260.5
+  },
+  {
+    "id": "SK-0099",
+    "metin": "Ürün açıklamasıyla gelen Kahve Makinesi birbirini tutmuyor, iade talep ediyorum (HK-107905).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-107905",
+    "tutar_tl": 2560
+  },
+  {
+    "id": "SK-0100",
+    "metin": "Bu siparişte üç sorun birden yaşadım: 6 gün gecikme, bıçak ünitesi hasarı ve fazladan ödeme. Lütfen acil ilgilenin (HK-102067).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102067",
+    "tutar_tl": 6680.9
+  },
+  {
+    "id": "SK-0101",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Masaüstü Bilgisayar siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-105446",
+    "tutar_tl": 5800.9
+  },
+  {
+    "id": "SK-0102",
+    "metin": "Saç Kurutma Makinesi ürünü hem geç geldi hem de kablosu parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-109033",
+    "tutar_tl": 4820
+  },
+  {
+    "id": "SK-0103",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 10 gün gecikme oldu, Akıllı Telefon Kılıfı hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2220 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-101343",
+    "tutar_tl": 4440.9
+  },
+  {
+    "id": "SK-0104",
+    "metin": "Bu kaçıncı sefer geç geliyor bilmiyorum, Masaj Aleti siparişim 3 gün gecikti, çok memnun değilim.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~276 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-109007",
+    "tutar_tl": 1840.5
+  },
+  {
+    "id": "SK-0105",
+    "metin": "Siparişim çok geç ulaştı (7 gün), üstüne üstlük Blender Seti hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-104835",
+    "tutar_tl": 1990
+  },
+  {
+    "id": "SK-0106",
+    "metin": "Aldığım Spor Ayakkabı hasarlı geldi, cam kapağı kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 3000 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-108486",
+    "tutar_tl": 3000.5
+  },
+  {
+    "id": "SK-0107",
+    "metin": "Siparişim çok geç ulaştı (4 gün), üstüne üstlük Televizyon (55 inç) hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-104106",
+    "tutar_tl": 6960
+  },
+  {
+    "id": "SK-0108",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 6 gün gecikme oldu, Kitap Seti hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~636 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-100387",
+    "tutar_tl": 2120.5
+  },
+  {
+    "id": "SK-0109",
+    "metin": "Siparişim çok geç ulaştı (7 gün), üstüne üstlük Projeksiyon Cihazı hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-108837",
+    "tutar_tl": 5330.5
+  },
+  {
+    "id": "SK-0110",
+    "metin": "Üzgünüm ama Projeksiyon Cihazı ürünüm tamamen kullanılmaz halde, bıçak ünitesi parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 7631 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-101983",
+    "tutar_tl": 7630.9
+  },
+  {
+    "id": "SK-0111",
+    "metin": "Banka ekstreme baktığımda Mutfak Robotu siparişim için iki kez çekim yapılmış görünüyor (HK-102950). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-102950",
+    "tutar_tl": 1890
+  },
+  {
+    "id": "SK-0112",
+    "metin": "HK-106512 numaralı siparişte tek ürün aldım ama hesabımdan iki ayrı ödeme düştü, mükerrer ödeme iadesi istiyorum.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-106512",
+    "tutar_tl": 6800
+  },
+  {
+    "id": "SK-0113",
+    "metin": "Elektrikli Süpürge ürünü hem geç geldi hem de gövdesi parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102002",
+    "tutar_tl": 9140.9
+  },
+  {
+    "id": "SK-0114",
+    "metin": "Siparişimi 14 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-100452). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~665 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-100452",
+    "tutar_tl": 1330.5
+  },
+  {
+    "id": "SK-0115",
+    "metin": "Ödemeyi yaparken sayfa yenilendi ve kartımdan 5220 TL iki defa çekildi, Masaj Aleti siparişi tek. Lütfen inceleyin.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-102492",
+    "tutar_tl": 5220
+  },
+  {
+    "id": "SK-0116",
+    "metin": "Üzgünüm ama Masaj Aleti ürünüm tamamen kullanılmaz halde, kapak menteşesi parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 8880 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-102041",
+    "tutar_tl": 8880.5
+  },
+  {
+    "id": "SK-0117",
+    "metin": "Üzgünüm ama Cilt Bakım Seti ürünüm tamamen kullanılmaz halde, su haznesi parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 6191 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-104246",
+    "tutar_tl": 6190.9
+  },
+  {
+    "id": "SK-0118",
+    "metin": "Müşteri hizmetleriyle daha önce konuşmuştum ama sonuç alamadım, tekrar yazıyorum.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0119",
+    "metin": "Bu ne böyle, hiç memnun kalmadım, ilgilenin artık.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0120",
+    "metin": "Kahve Makinesi ürünü hem geç geldi hem de kablosu parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-109622",
+    "tutar_tl": 6900
+  },
+  {
+    "id": "SK-0121",
+    "metin": "Bu siparişte üç sorun birden yaşadım: 2 gün gecikme, bıçak ünitesi hasarı ve fazladan ödeme. Lütfen acil ilgilenin (HK-102131).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102131",
+    "tutar_tl": 9990.9
+  },
+  {
+    "id": "SK-0122",
+    "metin": "Siparişim çok geç ulaştı (3 gün), üstüne üstlük Kadın Çantası hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107267",
+    "tutar_tl": 3490.9
+  },
+  {
+    "id": "SK-0123",
+    "metin": "Saç Kurutma Makinesi siparişim hem 6 gün geç geldi hem de kutu açıldığında bıçak ünitesi kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-100842).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-100842",
+    "tutar_tl": 3390.5
+  },
+  {
+    "id": "SK-0124",
+    "metin": "Kargo takip numaram HKT-55168, 7 gündür güncelleme yok. Oyuncak Araba Seti siparişim nerede kaldı?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~60 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-106209",
+    "tutar_tl": 170.5
+  },
+  {
+    "id": "SK-0125",
+    "metin": "Siparişim çok geç ulaştı (8 gün), üstüne üstlük Masaüstü Bilgisayar hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-104295",
+    "tutar_tl": 1300.9
+  },
+  {
+    "id": "SK-0126",
+    "metin": "Erkek Ceket ürünüm acil lazımdı, 2 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~303 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-104462",
+    "tutar_tl": 3030.9
+  },
+  {
+    "id": "SK-0127",
+    "metin": "Malatya adresine gönderilen Blender Seti siparişim hâlâ elime ulaşmadı, 7 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~739 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-105925",
+    "tutar_tl": 2110.9
+  },
+  {
+    "id": "SK-0128",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 7 gün gecikme oldu, Bebek Arabası hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~634 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-105977",
+    "tutar_tl": 1810.5
+  },
+  {
+    "id": "SK-0129",
+    "metin": "Ürün açıklamasıyla gelen Cilt Bakım Seti birbirini tutmuyor, iade talep ediyorum (HK-107253).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-107253",
+    "tutar_tl": 1670.9
+  },
+  {
+    "id": "SK-0130",
+    "metin": "Hem kargo 4 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Cilt Bakım Seti için acil dönüş bekliyorum (HK-105585).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-105585",
+    "tutar_tl": 3390.9
+  },
+  {
+    "id": "SK-0131",
+    "metin": "Akıllı Saat ürünü hem geç geldi hem de kablosu parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107847",
+    "tutar_tl": 7220
+  },
+  {
+    "id": "SK-0132",
+    "metin": "Bebek Arabası siparişim hem 4 gün geç geldi hem de kutu açıldığında kablosu kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-100858).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-100858",
+    "tutar_tl": 5580
+  },
+  {
+    "id": "SK-0133",
+    "metin": "Blender Seti siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109798",
+    "tutar_tl": 350.5
+  },
+  {
+    "id": "SK-0134",
+    "metin": "Ofis Koltuğu ürünü hem geç geldi hem de kumandası parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107344",
+    "tutar_tl": 6270
+  },
+  {
+    "id": "SK-0135",
+    "metin": "Geçen hafta bir şey sipariş etmiştim, hâlâ bir haber yok, ne oldu acaba?",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0136",
+    "metin": "Oyun Konsolu siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-103262.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 451 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-103262",
+    "tutar_tl": 450.9
+  },
+  {
+    "id": "SK-0137",
+    "metin": "Daha önce yazdığım mesaja hâlâ cevap gelmedi, konu neydi tam hatırlamıyorum bile.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0138",
+    "metin": "Paketi açtığımda Projeksiyon Cihazı ürününün kapak menteşesi bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 300 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-109221",
+    "tutar_tl": 300
+  },
+  {
+    "id": "SK-0139",
+    "metin": "Cilt Bakım Seti ürününü beğenmedim, 14 gün içindeyim, iade etmek istiyorum. Sipariş no: HK-109729.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109729",
+    "tutar_tl": 2550.5
+  },
+  {
+    "id": "SK-0140",
+    "metin": "Van adresine gönderilen Yatak Örtüsü Seti siparişim hâlâ elime ulaşmadı, 7 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2034 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104119",
+    "tutar_tl": 5810
+  },
+  {
+    "id": "SK-0141",
+    "metin": "Aldığım Yatak Örtüsü Seti hasarlı geldi, bıçak ünitesi kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 1610 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-108056",
+    "tutar_tl": 1610
+  },
+  {
+    "id": "SK-0142",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 5 gün gecikme oldu, Parfüm Seti hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~193 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-108883",
+    "tutar_tl": 770.9
+  },
+  {
+    "id": "SK-0143",
+    "metin": "Hem kargo 5 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Cilt Bakım Seti için acil dönüş bekliyorum (HK-107285).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107285",
+    "tutar_tl": 1210.9
+  },
+  {
+    "id": "SK-0144",
+    "metin": "Aldığım Saç Kurutma Makinesi hasarlı geldi, kumandası kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 5030 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-106865",
+    "tutar_tl": 5030.5
+  },
+  {
+    "id": "SK-0145",
+    "metin": "Üzgünüm ama Koşu Bandı ürünüm tamamen kullanılmaz halde, bıçak ünitesi parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 5141 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-106818",
+    "tutar_tl": 5140.9
+  },
+  {
+    "id": "SK-0146",
+    "metin": "Hediye olarak aldığım Cilt Bakım Seti ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-107941",
+    "tutar_tl": 770
+  },
+  {
+    "id": "SK-0147",
+    "metin": "Yanlış beden/renk geldi, Bebek Arabası ürününü iade edip bedelimi geri almak istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-101330",
+    "tutar_tl": 950
+  },
+  {
+    "id": "SK-0148",
+    "metin": "Ürün açıklamasıyla gelen Erkek Ceket birbirini tutmuyor, iade talep ediyorum (HK-109325).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-109325",
+    "tutar_tl": 4860.5
+  },
+  {
+    "id": "SK-0149",
+    "metin": "Merhaba, Kitap Seti siparişim 6 gündür gelmedi, sözü verilen teslim tarihi geçeli oldu. Sipariş no: HK-108900. Ne zaman gelecek?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~972 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-108900",
+    "tutar_tl": 3240.9
+  },
+  {
+    "id": "SK-0150",
+    "metin": "Banka ekstreme baktığımda Saç Kurutma Makinesi siparişim için iki kez çekim yapılmış görünüyor (HK-108864). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-108864",
+    "tutar_tl": 510.9
+  },
+  {
+    "id": "SK-0151",
+    "metin": "Diyarbakır adresine gönderilen Akıllı Saat siparişim hâlâ elime ulaşmadı, 1 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~88 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-108701",
+    "tutar_tl": 1760
+  },
+  {
+    "id": "SK-0152",
+    "metin": "Hem kargo 3 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Blender Seti için acil dönüş bekliyorum (HK-101494).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-101494",
+    "tutar_tl": 4620
+  },
+  {
+    "id": "SK-0153",
+    "metin": "Van adresine gönderilen Erkek Ceket siparişim hâlâ elime ulaşmadı, 3 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~884 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-107007",
+    "tutar_tl": 5890
+  },
+  {
+    "id": "SK-0154",
+    "metin": "Hem kargo 6 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Kablosuz Kulaklık için acil dönüş bekliyorum (HK-102955).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102955",
+    "tutar_tl": 9630.5
+  },
+  {
+    "id": "SK-0155",
+    "metin": "Ödemeyi yaparken sayfa yenilendi ve kartımdan 2081 TL iki defa çekildi, Cilt Bakım Seti siparişi tek. Lütfen inceleyin.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-105272",
+    "tutar_tl": 2080.9
+  },
+  {
+    "id": "SK-0156",
+    "metin": "Kütahya adresine gönderilen Oyuncak Araba Seti siparişim hâlâ elime ulaşmadı, 8 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1072 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-101982",
+    "tutar_tl": 2680
+  },
+  {
+    "id": "SK-0157",
+    "metin": "HK-104349 numaralı siparişimde Mutfak Robotu paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 7591 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-104349",
+    "tutar_tl": 7590.9
+  },
+  {
+    "id": "SK-0158",
+    "metin": "Kitap Seti ürünüm acil lazımdı, 8 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2052 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-109105",
+    "tutar_tl": 5130
+  },
+  {
+    "id": "SK-0159",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Elektrikli Süpürge siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-107749",
+    "tutar_tl": 7370.5
+  },
+  {
+    "id": "SK-0160",
+    "metin": "Aldığım Koşu Bandı hasarlı geldi, su haznesi kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 161 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-100508",
+    "tutar_tl": 160.9
+  },
+  {
+    "id": "SK-0161",
+    "metin": "Kargo takip numaram HKT-55045, 14 gündür güncelleme yok. Kahve Makinesi siparişim nerede kaldı?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1780 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-100058",
+    "tutar_tl": 3560
+  },
+  {
+    "id": "SK-0162",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Saç Kurutma Makinesi siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-108742",
+    "tutar_tl": 4040.5
+  },
+  {
+    "id": "SK-0163",
+    "metin": "Ofis Koltuğu siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-105700",
+    "tutar_tl": 2240.5
+  },
+  {
+    "id": "SK-0164",
+    "metin": "Hem kargo 5 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Blender Seti için acil dönüş bekliyorum (HK-102306).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102306",
+    "tutar_tl": 8860.9
+  },
+  {
+    "id": "SK-0165",
+    "metin": "Ödemeyi yaparken sayfa yenilendi ve kartımdan 4820 TL iki defa çekildi, Dizüstü Bilgisayar Standı siparişi tek. Lütfen inceleyin.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-108617",
+    "tutar_tl": 4820
+  },
+  {
+    "id": "SK-0166",
+    "metin": "Yanlış beden/renk geldi, Akıllı Telefon Kılıfı ürününü iade edip bedelimi geri almak istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-104102",
+    "tutar_tl": 280
+  },
+  {
+    "id": "SK-0167",
+    "metin": "Televizyon (55 inç) siparişim hem 2 gün geç geldi hem de kutu açıldığında kablosu kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-105876).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-105876",
+    "tutar_tl": 3020
+  },
+  {
+    "id": "SK-0168",
+    "metin": "Siparişim çok geç ulaştı (2 gün), üstüne üstlük Kitap Seti hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107222",
+    "tutar_tl": 3930.9
+  },
+  {
+    "id": "SK-0169",
+    "metin": "Üzgünüm ama Mutfak Robotu ürünüm tamamen kullanılmaz halde, cam kapağı parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 420 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-109246",
+    "tutar_tl": 420
+  },
+  {
+    "id": "SK-0170",
+    "metin": "Siparişimle ilgili bir sorun var, biriyle konuşmam lazım.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0171",
+    "metin": "HK-100823 numaralı siparişimde Spor Ayakkabı paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 440 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-100823",
+    "tutar_tl": 440.5
+  },
+  {
+    "id": "SK-0172",
+    "metin": "Paketi açtığımda Kadın Çantası ürününün su haznesi bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 410 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-102503",
+    "tutar_tl": 410.5
+  },
+  {
+    "id": "SK-0173",
+    "metin": "Çocuk Kitap Seti siparişim hem 2 gün geç geldi hem de kutu açıldığında kumandası kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-103629).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-103629",
+    "tutar_tl": 3280.5
+  },
+  {
+    "id": "SK-0174",
+    "metin": "Siparişimi 14 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-103258). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~855 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-103258",
+    "tutar_tl": 1710.5
+  },
+  {
+    "id": "SK-0175",
+    "metin": "Genel olarak hizmetinizden memnun değilim, son zamanlarda işler kötü gidiyor.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0176",
+    "metin": "Aldığım Çocuk Kitap Seti hasarlı geldi, su haznesi kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 10521 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-103130",
+    "tutar_tl": 10520.9
+  },
+  {
+    "id": "SK-0177",
+    "metin": "Hediye olarak aldığım Televizyon (55 inç) ihtiyacımı karşılamadı, cayma hakkımı kullanıp iade etmek istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-102369",
+    "tutar_tl": 2110
+  },
+  {
+    "id": "SK-0178",
+    "metin": "Çocuk Kitap Seti siparişim hem 8 gün geç geldi hem de kutu açıldığında ekranı kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-109919).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-109919",
+    "tutar_tl": 8320.9
+  },
+  {
+    "id": "SK-0179",
+    "metin": "Bu Kadın Çantası ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55001.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 11541 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107144",
+    "tutar_tl": 11540.9
+  },
+  {
+    "id": "SK-0180",
+    "metin": "Malatya adresine gönderilen Kablosuz Kulaklık siparişim hâlâ elime ulaşmadı, 6 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~720 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-109641",
+    "tutar_tl": 2400
+  },
+  {
+    "id": "SK-0181",
+    "metin": "Hem kargo 5 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Blender Seti için acil dönüş bekliyorum (HK-109080).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-109080",
+    "tutar_tl": 2410
+  },
+  {
+    "id": "SK-0182",
+    "metin": "Tablet ürünüm acil lazımdı, 2 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~260 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-105038",
+    "tutar_tl": 2600
+  },
+  {
+    "id": "SK-0183",
+    "metin": "Bu Dizüstü Bilgisayar Standı ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55026.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 8200 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-109481",
+    "tutar_tl": 8200.5
+  },
+  {
+    "id": "SK-0184",
+    "metin": "Ödemeyi yaparken sayfa yenilendi ve kartımdan 3091 TL iki defa çekildi, Oyuncak Araba Seti siparişi tek. Lütfen inceleyin.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-107622",
+    "tutar_tl": 3090.9
+  },
+  {
+    "id": "SK-0185",
+    "metin": "Bu siparişte üç sorun birden yaşadım: 3 gün gecikme, su haznesi hasarı ve fazladan ödeme. Lütfen acil ilgilenin (HK-107450).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107450",
+    "tutar_tl": 6770.9
+  },
+  {
+    "id": "SK-0186",
+    "metin": "Banka ekstreme baktığımda Mutfak Robotu siparişim için iki kez çekim yapılmış görünüyor (HK-106274). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-106274",
+    "tutar_tl": 2540.5
+  },
+  {
+    "id": "SK-0187",
+    "metin": "İzmir adresine gönderilen Elektrikli Süpürge siparişim hâlâ elime ulaşmadı, 8 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~2364 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-107508",
+    "tutar_tl": 5910
+  },
+  {
+    "id": "SK-0188",
+    "metin": "Bu siparişte üç sorun birden yaşadım: 8 gün gecikme, kumandası hasarı ve fazladan ödeme. Lütfen acil ilgilenin (HK-103705).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-103705",
+    "tutar_tl": 8050.9
+  },
+  {
+    "id": "SK-0189",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 4 gün gecikme oldu, Koşu Bandı hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~808 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-101519",
+    "tutar_tl": 4040
+  },
+  {
+    "id": "SK-0190",
+    "metin": "Kablosuz Kulaklık siparişim hem 4 gün geç geldi hem de kutu açıldığında bıçak ünitesi kırık çıktı. Hem gecikme hem hasar için tazminat istiyorum (HK-102972).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-102972",
+    "tutar_tl": 6930.5
+  },
+  {
+    "id": "SK-0191",
+    "metin": "HK-108834 numaralı siparişim planlanan tarihten 5 gün sonra hâlâ teslim edilmedi, bilgi almak istiyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~375 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-108834",
+    "tutar_tl": 1500.9
+  },
+  {
+    "id": "SK-0192",
+    "metin": "Hem kargo 2 gün gecikti hem de kartımdan yanlışlıkla iki kez para çekildi, Masaj Aleti için acil dönüş bekliyorum (HK-109121).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-109121",
+    "tutar_tl": 9710.9
+  },
+  {
+    "id": "SK-0193",
+    "metin": "Aldığım Bebek Arabası hasarlı geldi, su haznesi kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 260 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-103777",
+    "tutar_tl": 260
+  },
+  {
+    "id": "SK-0194",
+    "metin": "HK-102529 numaralı siparişte tek ürün aldım ama hesabımdan iki ayrı ödeme düştü, mükerrer ödeme iadesi istiyorum.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-102529",
+    "tutar_tl": 910.5
+  },
+  {
+    "id": "SK-0195",
+    "metin": "Banka ekstreme baktığımda Mutfak Robotu siparişim için iki kez çekim yapılmış görünüyor (HK-104847). Fazladan ödemeyi iade eder misiniz?",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-104847",
+    "tutar_tl": 7310.5
+  },
+  {
+    "id": "SK-0196",
+    "metin": "HK-107800 numaralı siparişimde Kadın Çantası paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 870 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107800",
+    "tutar_tl": 870
+  },
+  {
+    "id": "SK-0197",
+    "metin": "Televizyon (55 inç) ürününü beğenmedim, 14 gün içindeyim, iade etmek istiyorum. Sipariş no: HK-100224.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-100224",
+    "tutar_tl": 2970.5
+  },
+  {
+    "id": "SK-0198",
+    "metin": "Bu Televizyon (55 inç) ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55280.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 11850 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-102073",
+    "tutar_tl": 11850.5
+  },
+  {
+    "id": "SK-0199",
+    "metin": "Yanlış beden/renk geldi, Oyun Konsolu ürününü iade edip bedelimi geri almak istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-101858",
+    "tutar_tl": 2510
+  },
+  {
+    "id": "SK-0200",
+    "metin": "Bu Cilt Bakım Seti ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55063.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 8491 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-106812",
+    "tutar_tl": 8490.9
+  },
+  {
+    "id": "SK-0201",
+    "metin": "Van adresine gönderilen Spor Ayakkabı siparişim hâlâ elime ulaşmadı, 7 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1844 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104315",
+    "tutar_tl": 5270
+  },
+  {
+    "id": "SK-0202",
+    "metin": "Yanlış beden/renk geldi, Erkek Ceket ürününü iade edip bedelimi geri almak istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-101625",
+    "tutar_tl": 4050
+  },
+  {
+    "id": "SK-0203",
+    "metin": "Siparişimi 1 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-106924). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~182 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-106924",
+    "tutar_tl": 3630.5
+  },
+  {
+    "id": "SK-0204",
+    "metin": "Elektrikli Süpürge siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-103020.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 450 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-103020",
+    "tutar_tl": 450
+  },
+  {
+    "id": "SK-0205",
+    "metin": "Masaj Aleti ürünüm acil lazımdı, 4 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~380 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-101169",
+    "tutar_tl": 1900.9
+  },
+  {
+    "id": "SK-0206",
+    "metin": "Bebek Arabası ürünü hem geç geldi hem de gövdesi parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-107894",
+    "tutar_tl": 8430
+  },
+  {
+    "id": "SK-0207",
+    "metin": "Daha önce yazdığım mesaja hâlâ cevap gelmedi, konu neydi tam hatırlamıyorum bile.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0208",
+    "metin": "Kargo takip numaram HKT-55768, 14 gündür güncelleme yok. Oyuncak Araba Seti siparişim nerede kaldı?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1815 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104371",
+    "tutar_tl": 3630
+  },
+  {
+    "id": "SK-0209",
+    "metin": "Bu Oyun Konsolu ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55484.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 4980 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-102068",
+    "tutar_tl": 4980.5
+  },
+  {
+    "id": "SK-0210",
+    "metin": "Siparişim çok geç ulaştı (5 gün), üstüne üstlük Kablosuz Kulaklık hasarlı; ayrıca bu tutarın bir kısmı için iade de yapmak istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-105869",
+    "tutar_tl": 3510
+  },
+  {
+    "id": "SK-0211",
+    "metin": "Mobil uygulamada ödeme hata verdi ama yine de iki kez tahsilat yapılmış, Masaüstü Bilgisayar siparişim için.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-107056",
+    "tutar_tl": 1640
+  },
+  {
+    "id": "SK-0212",
+    "metin": "Parfüm Seti siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-104375",
+    "tutar_tl": 2960
+  },
+  {
+    "id": "SK-0213",
+    "metin": "Ürün açıklamasıyla gelen Bebek Arabası birbirini tutmuyor, iade talep ediyorum (HK-108199).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-108199",
+    "tutar_tl": 2910.5
+  },
+  {
+    "id": "SK-0214",
+    "metin": "Bu kaçıncı sefer geç geliyor bilmiyorum, Saç Kurutma Makinesi siparişim 5 gün gecikti, çok memnun değilim.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~935 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-104573",
+    "tutar_tl": 3740.9
+  },
+  {
+    "id": "SK-0215",
+    "metin": "HK-103886 numaralı siparişte tek ürün aldım ama hesabımdan iki ayrı ödeme düştü, mükerrer ödeme iadesi istiyorum.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-103886",
+    "tutar_tl": 4050.9
+  },
+  {
+    "id": "SK-0216",
+    "metin": "Masaj Aleti siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-101713",
+    "tutar_tl": 4540
+  },
+  {
+    "id": "SK-0217",
+    "metin": "Paketi açtığımda Kahve Makinesi ürününün kumandası bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 6051 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-102885",
+    "tutar_tl": 6050.9
+  },
+  {
+    "id": "SK-0218",
+    "metin": "Kargo takip numaram HKT-55459, 4 gündür güncelleme yok. Parfüm Seti siparişim nerede kaldı?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~894 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-102296",
+    "tutar_tl": 4470
+  },
+  {
+    "id": "SK-0219",
+    "metin": "Parfüm Seti ürünüm acil lazımdı, 9 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1674 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-102170",
+    "tutar_tl": 3720
+  },
+  {
+    "id": "SK-0220",
+    "metin": "???? siparişim nerede yaa anlamadım hiç bişey",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0221",
+    "metin": "Blender Seti ürünü hem geç geldi hem de kapak menteşesi parçası eksik çıktı, hem gecikme tazminatı hem parça değişimi istiyorum.",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-106464",
+    "tutar_tl": 5690
+  },
+  {
+    "id": "SK-0222",
+    "metin": "Ürün açıklamasıyla gelen Dizüstü Bilgisayar Standı birbirini tutmuyor, iade talep ediyorum (HK-107679).",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-107679",
+    "tutar_tl": 3670.5
+  },
+  {
+    "id": "SK-0223",
+    "metin": "Siparişimle ilgili bir sorun var, biriyle konuşmam lazım.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0224",
+    "metin": "Diyarbakır adresine gönderilen Projeksiyon Cihazı siparişim hâlâ elime ulaşmadı, 4 gündür gecikiyor. Kargo takibi hiç ilerlemiyor.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~418 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-106669",
+    "tutar_tl": 2090
+  },
+  {
+    "id": "SK-0225",
+    "metin": "Aldığım Bebek Arabası hasarlı geldi, cam kapağı kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 8801 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107140",
+    "tutar_tl": 8800.9
+  },
+  {
+    "id": "SK-0226",
+    "metin": "Paketi açtığımda Projeksiyon Cihazı ürününün kumandası bölümünde ciddi hasar gördüm, fotoğraflarını da ekliyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 7010 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-107612",
+    "tutar_tl": 7010.5
+  },
+  {
+    "id": "SK-0227",
+    "metin": "Bu Kadın Çantası ürünü hasarlı teslim edildi, değişim ya da tazminat talep ediyorum. Takip no: HKT-55567.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 391 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-104844",
+    "tutar_tl": 390.9
+  },
+  {
+    "id": "SK-0228",
+    "metin": "Bu siparişte üç sorun birden yaşadım: 9 gün gecikme, ekranı hasarı ve fazladan ödeme. Lütfen acil ilgilenin (HK-104986).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-104986",
+    "tutar_tl": 1190
+  },
+  {
+    "id": "SK-0229",
+    "metin": "Tablet ürünüm acil lazımdı, 2 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~512 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-106658",
+    "tutar_tl": 5120.5
+  },
+  {
+    "id": "SK-0230",
+    "metin": "Bu siparişte üç sorun birden yaşadım: 9 gün gecikme, gövdesi hasarı ve fazladan ödeme. Lütfen acil ilgilenin (HK-106367).",
+    "kategori": "Çoklu Niyet",
+    "beklenen_aksiyon": "İnsan Onayı - Çoklu Niyet",
+    "gerekce": "Şikâyet birden fazla niyet içeriyor (ör. gecikme+hasar, hasar+iade, gecikme+çift ödeme); tek kategoriye indirgenemediği için insana yönlendirilir.",
+    "ilgili_siparis_no": "HK-106367",
+    "tutar_tl": 7060.9
+  },
+  {
+    "id": "SK-0231",
+    "metin": "Siparişimi 4 gün önce teslim almam gerekiyordu ama hâlâ yolda (HK-102900). Bu gecikme için ne yapacaksınız?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~874 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-102900",
+    "tutar_tl": 4370
+  },
+  {
+    "id": "SK-0232",
+    "metin": "HK-103919 numaralı siparişimde Termos Seti paketten hasarlı çıktı, kargo elemanı dikkatsiz davranmış olmalı.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 330 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-103919",
+    "tutar_tl": 330
+  },
+  {
+    "id": "SK-0233",
+    "metin": "4 Kişilik Yemek Takımı ürünüm acil lazımdı, 7 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~193 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-105974",
+    "tutar_tl": 550.5
+  },
+  {
+    "id": "SK-0234",
+    "metin": "Merhaba, Masaj Aleti siparişim 2 gündür gelmedi, sözü verilen teslim tarihi geçeli oldu. Sipariş no: HK-109674. Ne zaman gelecek?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~447 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-109674",
+    "tutar_tl": 4470
+  },
+  {
+    "id": "SK-0235",
+    "metin": "Bu kaçıncı sefer geç geliyor bilmiyorum, Bebek Arabası siparişim 3 gün gecikti, çok memnun değilim.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~849 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-109197",
+    "tutar_tl": 5660.5
+  },
+  {
+    "id": "SK-0236",
+    "metin": "Mikrodalga Fırın siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-100042",
+    "tutar_tl": 1590.9
+  },
+  {
+    "id": "SK-0237",
+    "metin": "Parfüm Seti siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-105813.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 321 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-105813",
+    "tutar_tl": 320.9
+  },
+  {
+    "id": "SK-0238",
+    "metin": "HK-107711 numaralı siparişim planlanan tarihten 7 gün sonra hâlâ teslim edilmedi, bilgi almak istiyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~847 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-107711",
+    "tutar_tl": 2420
+  },
+  {
+    "id": "SK-0239",
+    "metin": "Sözleşmede yazan teslim süresi geçti, 3 gün gecikme oldu, Cilt Bakım Seti hâlâ elime geçmedi. Tazminat talep ediyorum.",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Gecikme kısa/orta süreli, hesaplanan tazminat ~359 TL, eşik altında; politika gereği otomatik kupon uygulanabilir.",
+    "ilgili_siparis_no": "HK-109125",
+    "tutar_tl": 2390.9
+  },
+  {
+    "id": "SK-0240",
+    "metin": "Üzgünüm ama Elektrikli Süpürge ürünüm tamamen kullanılmaz halde, kumandası parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 240 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-105238",
+    "tutar_tl": 240
+  },
+  {
+    "id": "SK-0241",
+    "metin": "HK-105314 numaralı siparişte tek ürün aldım ama hesabımdan iki ayrı ödeme düştü, mükerrer ödeme iadesi istiyorum.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-105314",
+    "tutar_tl": 720.5
+  },
+  {
+    "id": "SK-0242",
+    "metin": "Mutfak Robotu ürününü beğenmedim, 14 gün içindeyim, iade etmek istiyorum. Sipariş no: HK-107141.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-107141",
+    "tutar_tl": 3400.5
+  },
+  {
+    "id": "SK-0243",
+    "metin": "Yanlış beden/renk geldi, Oyun Konsolu ürününü iade edip bedelimi geri almak istiyorum.",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-102441",
+    "tutar_tl": 4800.5
+  },
+  {
+    "id": "SK-0244",
+    "metin": "Çocuk Kitap Seti siparişimden vazgeçtim, kullanılmadı, orijinal ambalajında, iade sürecini başlatır mısınız?",
+    "kategori": "İade",
+    "beklenen_aksiyon": "İnsan Onayı - İade Onayı",
+    "gerekce": "Politika gereği tüm iade onayları, tutardan bağımsız olarak insan onayına tabidir.",
+    "ilgili_siparis_no": "HK-102236",
+    "tutar_tl": 4570
+  },
+  {
+    "id": "SK-0245",
+    "metin": "Genel olarak hizmetinizden memnun değilim, son zamanlarda işler kötü gidiyor.",
+    "kategori": "Belirsiz",
+    "beklenen_aksiyon": "İnsan Onayı - Düşük Güven Skoru",
+    "gerekce": "Metin çok kısa/belirsiz veya sipariş bilgisi eksik; sınıflandırma agent'ının güven skoru düşük kalır, insana aktarılır.",
+    "ilgili_siparis_no": "",
+    "tutar_tl": ""
+  },
+  {
+    "id": "SK-0246",
+    "metin": "Ödemeyi yaparken sayfa yenilendi ve kartımdan 6491 TL iki defa çekildi, Akıllı Telefon Kılıfı siparişi tek. Lütfen inceleyin.",
+    "kategori": "Çift Ödeme",
+    "beklenen_aksiyon": "İnsan Onayı - Çift Ödeme Doğrulama",
+    "gerekce": "Mükerrer ödeme iddiaları, muhasebe/banka ekstresi doğrulaması gerektirdiğinden her zaman insan onayına yönlendirilir.",
+    "ilgili_siparis_no": "HK-106267",
+    "tutar_tl": 6490.9
+  },
+  {
+    "id": "SK-0247",
+    "metin": "Aldığım Oyun Konsolu hasarlı geldi, cam kapağı kısmı kırık/çatlak. Ne yapmam gerekiyor?",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 2700 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-102417",
+    "tutar_tl": 2700.5
+  },
+  {
+    "id": "SK-0248",
+    "metin": "Akıllı Saat ürünüm acil lazımdı, 14 gündür bekliyorum, teslimat çok gecikti. Mağduriyetimi giderir misiniz?",
+    "kategori": "Gecikme",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hesaplanan gecikme tazminatı ~1765 TL, 500 TL eşiğini aşıyor veya gecikme çok uzun (>=9 gün).",
+    "ilgili_siparis_no": "HK-100514",
+    "tutar_tl": 3530
+  },
+  {
+    "id": "SK-0249",
+    "metin": "Üzgünüm ama 4 Kişilik Yemek Takımı ürünüm tamamen kullanılmaz halde, cam kapağı parçası kopmuş. Tazminat istiyorum.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "İnsan Onayı - Tutar Eşiği",
+    "gerekce": "Hasarlı ürün bedeli 10130 TL, 500 TL eşiğinin üzerinde; tam/kısmi tazminat kararı insana bırakılır.",
+    "ilgili_siparis_no": "HK-108042",
+    "tutar_tl": 10130.5
+  },
+  {
+    "id": "SK-0250",
+    "metin": "Erkek Ceket siparişim bugün elime ulaştı ama kutu ezikti ve ürün kırık çıktı. Sipariş no: HK-108837.",
+    "kategori": "Hasar",
+    "beklenen_aksiyon": "Otomatik Yanıt",
+    "gerekce": "Hasarlı ürün bedeli 191 TL, eşik altında; standart değişim/iade süreci otomatik başlatılabilir.",
+    "ilgili_siparis_no": "HK-108837",
+    "tutar_tl": 190.9
+  }
+]
