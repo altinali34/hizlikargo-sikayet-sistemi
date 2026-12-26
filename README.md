@@ -17,9 +17,11 @@ pip install -r requirements.txt
 ```
 
 ## Ortam Değişkenleri
+$env:TELEGRAM_BOT_TOKEN="BOT_TOKENIN"
 - `TELEGRAM_BOT_TOKEN`: Telegram botu için zorunlu
 - `ANTHROPIC_API_KEY`: İsteğe bağlı (yoksa offline/demo akışı çalışır)
 
 ## Çalıştırma
 - Telegram botu: `python telegram_bot.py`
 - Arayüz: `streamlit run streamlit_app.py`
+
