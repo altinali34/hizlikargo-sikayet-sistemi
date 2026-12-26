@@ -806,7 +806,7 @@ def should_route_to_human(
     agent prompt'ları, workflow kodu ve bu fonksiyonun senkron kalmasını
     kolaylaştırır.
     """
-    if category in {"İade", "Çift Ödeme", "Çoklu Niyet"}:
+    if category in {"İade", "Çift Ödeme", "Çoklu Niyet", "Kayıp", "Kayip"}:
         return True, f"Kategori '{category}' politika gereği her zaman insan onayı gerektirir."
 
     if (

@@ -98,13 +98,12 @@ class MissingAPIKeyError(LLMAgentError):
 # 1) SINIFLANDIRMA AGENT'I — Pydantic çıktı şeması
 # --------------------------------------------------------------------------- #
 
-KategoriLiteral = Literal["Kargo/Teslimat", "Hasar/İade", "Ödeme/Fatura", "Diğer"]
+KategoriLiteral = Literal[
+    "Kargo/Teslimat", "Hasar/İade", "Ödeme/Fatura",
+    "Gecikme", "Hasar", "İade", "Çift Ödeme", "Çoklu Niyet", "Belirsiz", "Diğer"
+]
 
-# Kategori -> birim eşlemesi TEK bir yerde tutulur; "İlgili Birim" alanını
-# modelin serbest metin üretimine bırakmak yerine burada deterministik olarak
-# doğrulayıp gerekirse düzeltiyoruz (bkz. aşağıdaki model_validator) —
-# departman yönlendirmesi gibi iş-kritik bir alanın tutarlılığını LLM'in
-# söz dizimsel tercihine bağlı bırakmak istemiyoruz.
+
 _CATEGORY_TO_DEPARTMENT: dict[str, str] = {
     "Kargo/Teslimat": "Lojistik ve Teslimat Birimi",
     "Hasar/İade": "Hasar ve İade Birimi",
@@ -153,6 +152,13 @@ class ClassificationResult(BaseModel):
     kisa_gerekce: Optional[str] = Field(
         None,
         description="Bu kategori/birimin neden seçildiğine dair tek cümlelik kısa gerekçe (opsiyonel, denetim amaçlı).",
+    )
+    tespit_edilen_niyetler: list[str] = Field(
+        default_factory=list,
+        description=(
+            "Şikâyette tespit edilen tüm niyetler (örn. ['Gecikme', 'Hasar']). "
+            "Tek niyetli şikâyetlerde tek elemanlı liste döndür."
+        ),
     )
 
     @field_validator("siparis_numarasi")
@@ -276,7 +282,7 @@ class AnthropicLLMClient(LLMClient):
 
     def __init__(
         self,
-        model: str = "claude-sonnet-4-6",
+        model: Optional[str] = None,
         api_key: Optional[str] = None,
         max_retries: int = 2,
         max_tokens: int = 1024,
@@ -297,7 +303,7 @@ class AnthropicLLMClient(LLMClient):
             )
 
         self._client = anthropic.Anthropic(api_key=resolved_key)
-        self._model = model
+        self._model = model or os.environ.get("HIZLIKARGO_ANTHROPIC_MODEL", "claude-sonnet-4-6")
         self._max_retries = max_retries
         self._max_tokens = max_tokens
 
@@ -446,7 +452,83 @@ class FakeLLMClient(LLMClient):
             insan_onayi_onerisi=bool(onerilen and onerilen > HUMAN_REVIEW_COMPENSATION_THRESHOLD_TL),
         )
 
+class OllamaLLMClient(LLMClient):
+    """Yerel Ollama modelleri (örn. qwen2.5:7b, llama3.1:8b) için istemci."""
 
+    def __init__(
+        self,
+        model: Optional[str] = None,
+        base_url: Optional[str] = None,
+        timeout_sec: int = 120,
+        max_retries: int = 2,
+    ) -> None:
+        self._model = model or os.environ.get("HIZLIKARGO_OLLAMA_MODEL", "qwen2.5:7b")
+        self._base_url = (
+            base_url or os.environ.get("OLLAMA_HOST", "http://localhost:11434")
+        ).rstrip("/")
+        self._timeout_sec = timeout_sec
+        self._max_retries = max_retries
+
+    def generate_structured(
+        self,
+        *,
+        system: str,
+        user: str,
+        schema: Type[T],
+        tool_name: str,
+        tool_description: str,
+    ) -> T:
+        import json as _json
+        import urllib.request
+
+        json_schema = schema.model_json_schema()
+        messages = [
+            {"role": "system", "content": system},
+            {
+                "role": "user",
+                "content": (
+                    f"{user}\n\n"
+                    f"Yanıtını SADECE şu JSON şemasına uygun bir nesne olarak ver:\n"
+                    f"{_json.dumps(json_schema, ensure_ascii=False)}"
+                ),
+            },
+        ]
+        last_error: Optional[str] = None
+
+        for attempt in range(1, self._max_retries + 2):
+            payload = {
+                "model": self._model,
+                "messages": messages,
+                "stream": False,
+                "format": json_schema,
+                "options": {"temperature": 0.0},
+            }
+            req = urllib.request.Request(
+                f"{self._base_url}/api/chat",
+                data=_json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=self._timeout_sec) as resp:
+                body = _json.loads(resp.read().decode("utf-8"))
+
+            content = (body.get("message") or {}).get("content", "")
+            try:
+                parsed = _json.loads(content)
+                return schema.model_validate(parsed)
+            except (ValueError, ValidationError) as exc:
+                last_error = str(exc)
+                messages.extend([
+                    {"role": "assistant", "content": content},
+                    {
+                        "role": "user",
+                        "content": f"JSON/şema hatası:\n{last_error}\nLütfen şemaya tam uyan JSON üret.",
+                    },
+                ])
+
+        raise StructuredOutputError(
+            f"Ollama ({self._model}) geçerli çıktı üretemedi. Son hata: {last_error}"
+        )
 # --------------------------------------------------------------------------- #
 # Agent 1: Sınıflandırma ve Yönlendirme
 # --------------------------------------------------------------------------- #
@@ -464,7 +546,10 @@ class ClassificationAgent:
         "metinde yoksa UYDURMA, null bırak.\n"
         "- Güven Skorunu dürüstçe ver: metin belirsizse, birden fazla konuyu "
         "birden içeriyorsa veya sipariş bilgisi eksikse düşük bir skor (<0.6) "
-        "ver; yüksek skor vermek için kendini zorlama."
+        "ver; yüksek skor vermek için kendini zorlama.\n"
+        "- Birden fazla talep veya niyet varsa (örn. hem gecikme hem hasar ya da "
+        "çift ödeme), tespit_edilen_niyetler listesinde tümünü belirt ve "
+        "kategori/belirsizlik durumunu dürüstçe yansıt."
     )
 
     def __init__(self, llm_client: LLMClient):

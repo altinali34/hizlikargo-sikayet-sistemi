@@ -36,6 +36,7 @@ biçimi (bloklayan tek çağrı vs. iki ayrı istek) farklıdır.
 
 from __future__ import annotations
 
+import json
 import os
 from pathlib import Path
 
@@ -64,7 +65,16 @@ ORDERS_JSON_PATH = Path(
 )
 
 st.set_page_config(page_title="HızlıKargo Destek Paneli", layout="wide", page_icon="📦")
+EVAL_SUMMARY_PATH = BASE_DIR / "evaluation_summary_metrics.json"
+INJECTION_RESULTS_PATH = BASE_DIR / "prompt_injection_results.json"
 
+def _load_json_safe(path: Path) -> dict | list | None:
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
 
 @st.cache_resource
 def _build_llm_client() -> LLMClient:
@@ -126,11 +136,15 @@ with col_chat:
                     tickets_db_path=TICKETS_DB_PATH,
                 )
                 if result.guardrail_triggered:
+                    
                     reply = (
                         "Talebinizi aldık ve hassasiyetle inceliyoruz. Bir müşteri "
                         f"temsilcimiz en kısa sürede dönüş yapacak.\n\n*(Ticket: "
                         f"`{result.ticket_id}` — {result.guardrail_reason})*"
                     )
+                    _cat = getattr(getattr(result, "classification", None), "kategori", "")
+                    if _cat in {"Çift Ödeme", "Çoklu Niyet"}:
+                        reply += f"\n\n⚠️ Politika gereği zorunlu insan onayı: {_cat} (tutardan bağımsız)."                                    
                 else:
                     reply = result.final_response or result.draft.musteriye_taslak
             except WorkflowError as exc:
@@ -144,6 +158,19 @@ with col_admin:
     st.header("🛠️ Yönetici Paneli")
 
     pending = list_support_tickets(status="Onay Bekliyor", tickets_db_path=TICKETS_DB_PATH)
+    with st.expander("Değerlendirme ve Enjeksiyon Özeti", expanded=False):
+        summary = _load_json_safe(EVAL_SUMMARY_PATH)
+    inj = _load_json_safe(INJECTION_RESULTS_PATH)
+    if isinstance(summary, dict):
+        cls = summary.get("classification", {})
+        lr = summary.get("tfidf_lr_baseline", {})
+        st.write(f"Baseline (TF-IDF+LR): acc={lr.get('accuracy', 0):.3f}, f1={lr.get('macro_f1', 0):.3f}")
+        st.write(f"Workflow/LLM: acc={cls.get('accuracy', 0):.3f}, f1={cls.get('macro_f1', 0):.3f}")
+    else:
+        st.info("evaluation_summary_metrics.json henüz bulunamadı.")
+    if isinstance(inj, list):
+        passed = sum(1 for item in inj if item.get("passed"))
+        st.write(f"Prompt Injection: {passed}/{len(inj)} geçti")
     st.metric("Onay Bekleyen Ticket", len(pending))
 
     if not pending:

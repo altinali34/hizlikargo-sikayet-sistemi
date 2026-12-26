@@ -118,6 +118,12 @@ _FINE_POLICY_CATEGORY_TO_SNAKE: dict[str, str] = {
 GUARDRAIL_COMPENSATION_THRESHOLD_TL: float = 500.0
 GUARDRAIL_CONFIDENCE_THRESHOLD: float = 0.75
 GUARDRAIL_ESCALATING_CATEGORY: str = "iade_onayi"
+GUARDRAIL_ESCALATING_CATEGORIES: frozenset[str] = frozenset({
+    "kayip", 
+    f"kayıp",
+    "iade_onayi",
+    "cift_odeme",
+})
 
 
 def resolve_fine_category(retrieved: list[RetrievedChunk]) -> str:
@@ -136,24 +142,8 @@ def evaluate_guardrail(
     tazminat_tutari: Optional[float],
     guven_skoru: float,
     kategori: str,
+    gecikme_gunu: Optional[int] = None,
 ) -> tuple[bool, Optional[str]]:
-    """Karar kapısının TEK ve SAF uygulaması. Görevde tanımlı üç koşulun
-    HER BİRİ bağımsız olarak kontrol edilir ve hangisinin/hangilerinin
-    tetiklendiği nedende açıkça belirtilir (sadece True/False değil, NEDEN
-    de döner — bir insan operatörün ekranında "neden buradayım" sorusunun
-    cevabı hazır olmalı).
-
-    Döner: (insana_git_mi, neden_veya_None)
-
-    NOT (bilinçli kapsam sınırı): Bu kapı AYNEN görevde yazıldığı gibi üç
-    koşulla sınırlıdır (tutar > 500, güven < 0.75, kategori == 'iade_onayi').
-    Örneğin 'cift_odeme' (çift ödeme) kategorisi burada AYRICA bir koşul
-    olarak YOKTUR — sadece tutar eşiğini aşarsa veya güven düşükse insana
-    gider. Bu bilinçli bir seçimdir (görevin tanımına sadık kalmak için);
-    çift ödeme iddialarının HER ZAMAN insana gitmesi isteniyorsa,
-    GUARDRAIL_ESCALATING_CATEGORY'ye 'cift_odeme' de eklenerek (veya bir
-    küme halinde genişletilerek) tek satırda genişletilebilir.
-    """
     reasons: list[str] = []
 
     if tazminat_tutari is not None and tazminat_tutari > GUARDRAIL_COMPENSATION_THRESHOLD_TL:
@@ -166,13 +156,16 @@ def evaluate_guardrail(
             f"guven_skoru ({guven_skoru:.2f}) < {GUARDRAIL_CONFIDENCE_THRESHOLD:.2f}"
         )
 
-    if kategori == GUARDRAIL_ESCALATING_CATEGORY:
-        reasons.append(f"kategori == '{GUARDRAIL_ESCALATING_CATEGORY}'")
+    norm_kat = (kategori or "").strip().lower()
+    if kategori in GUARDRAIL_ESCALATING_CATEGORIES or norm_kat in {"kayip", "kayıp"}:
+        reasons.append(f"kategori == '{kategori}'")
+
+    if gecikme_gunu is not None and gecikme_gunu >= 7:
+        reasons.append(f"gecikme_gunu ({gecikme_gunu}) >= 7")
 
     if reasons:
         return True, "Karar kapısı tetiklendi: " + " VEYA ".join(reasons) + "."
     return False, None
-
 
 # --------------------------------------------------------------------------- #
 # İnsan operatör arayüzü (terminal / arayüz) — soyutlanmış, test edilebilir
@@ -212,7 +205,7 @@ class CLIHumanReviewInterface(HumanReviewInterface):
     (bloklayan bir `input()` çağrısı — görevde istenen "işlemi durdur ve ...
     girdisi bekle" davranışının birebir karşılığı)."""
 
-    _VALID = {
+    _VALID = {  # noqa: RUF012
         "onayla": "Onayla", "1": "Onayla", "a": "Onayla",
         "düzenle": "Düzenle", "duzenle": "Düzenle", "2": "Düzenle", "d": "Düzenle",
         "reddet": "Reddet", "3": "Reddet", "r": "Reddet",
@@ -529,6 +522,11 @@ def run_complaint_intake(
         "2. Sınıflandırma",
         f"kategori={classification.kategori}, güven={classification.guven_skoru:.2f}",
     ))
+    _text_low = complaint_text.lower()
+    if ("kayıp" in _text_low or "kayip" in _text_low) and getattr(classification, "kategori", None) != "Kayıp":
+        classification.kategori = "Kayıp"
+        if hasattr(classification, "insan_onayi_onerisi"):
+            classification.insan_onayi_onerisi = True
 
     order: Optional[OrderDetails] = None
     if classification.siparis_numarasi:
@@ -571,6 +569,9 @@ def run_complaint_intake(
         kategori=fine_category,
     )
     audit.append(WorkflowAuditEntry("6. Karar Kapısı (Guardrail)", f"tetiklendi={triggered} | neden={reason}"))
+    if classification.kategori == "Kayıp" or fine_category == "Kayıp":
+        triggered = True
+        reason = reason or "Kayıp kargo kaydı insan onayı gerektiriyor."
 
     if triggered:
         flag_for_human_review(ticket_id, reason or "Karar kapısı tetiklendi.", **tickets_kwargs)

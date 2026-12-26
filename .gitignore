@@ -1,4 +1,11 @@
 .venv/
+.vscode/
 __pycache__/
-*.db
+*.pyc
 .env
+*.db
+*.sqlite3
+db_check.py
+prompt_injection_results.json
+evaluation_detailed_results.csv
+evaluation_summary_metrics.json
